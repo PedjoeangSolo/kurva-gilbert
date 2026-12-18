@@ -2,6 +2,8 @@
 
 Satu halaman HTML mandiri untuk mengacak dan mengembalikan gambar memakai kurva Gilbert. Semuanya jalan penuh di peramban.
 
+👉 Coba langsung: [https://pedjoeangsolo.github.io/kurva-gilbert/](https://pedjoeangsolo.github.io/kurva-gilbert/)
+
 ## Cara pakai
 
 1. Buka halamannya (`index.html`, atau lewat GitHub Pages repo ini).
